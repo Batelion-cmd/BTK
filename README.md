@@ -12,4 +12,4 @@ If you are searching for networks while running `internet-checker.bat`, it will 
 If you use `desktop-restart.bat` and it replaces your desktop with file explorer, restart your computer. It has happened to me sometimes, and it was an issue with a specific windows update.
 
 # NOTE
-These tools are completely open source, you just cant claim you wrote the whole thing yourself if you used my code. I am not responcible for anyone using these tools with bad intent.
+These tools are completely open source, you just cant claim you wrote the whole thing yourself if you used my code. I am not responsible for anyone using these tools with bad intent.
